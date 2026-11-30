@@ -56,3 +56,9 @@
 - **Промпт:** Бүгінгі жаңа файлдарды (`docs/problem.md`, `docs/user-stories.md`, `PROMPTS_LOG.md`) GitHub-қа жіберу.
 - **Шешім:** Пайдаланушы тек жаңа файлдарды жіберуді растады («жаңа файлдарды ғана ия»).
 - **Нәтиже:** `docs/problem.md`, `docs/user-stories.md` және `PROMPTS_LOG.md` коммитке қосылып, GitHub репозиториіне жүктелді.
+
+
+## Жазба #11 — FastAPI-дің алғашқы іске қосылатын нұсқасы (health)
+- **Промпт:** `@AGENTS.md @docs/layers.md @docs/api.md` бойынша FastAPI-дің алғашқы іске қосылатын нұсқасын жасау (`HealthRead`, `GET /api/health`, `main.py`).
+- **Шешім:** Жоспар мен нақтылау сұрақтары (`config.py`-ға `app_name` қосу, `main.py`-ды таза `FastAPI(...)` + `health` router-іне ауыстыру) пайдаланушымен расталды (`ия`).
+- **Нәтиже:** `backend/app/core/config.py`, `backend/app/schemas/health.py`, `backend/app/routers/health.py`, `backend/app/main.py` жасалды/жаңартылды, `PROMPTS_LOG.md` толықтырылды.

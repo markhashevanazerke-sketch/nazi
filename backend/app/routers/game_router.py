@@ -1,4 +1,5 @@
 from fastapi import APIRouter
+
 from app.schemas.dto import GameResultResponse, GameSubmitRequest, UserProfileResponse
 from app.services.game_service import game_service
 

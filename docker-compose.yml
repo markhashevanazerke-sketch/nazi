@@ -25,6 +25,19 @@ services:
       - "5672:5672"
       - "15672:15672"
 
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.0
+    container_name: qadam-keycloak
+    restart: unless-stopped
+    command: ["start-dev", "--import-realm"]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: ${KEYCLOAK_ADMIN:-admin}
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KEYCLOAK_ADMIN_PASSWORD:-admin}
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./keycloak/realm-qadam.json:/opt/keycloak/data/import/realm-qadam.json:ro
+
 volumes:
   postgres_data:
 
